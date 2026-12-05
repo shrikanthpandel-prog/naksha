@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "stops": [
+    {"id": "A", "name": "Sample origin"},
+    {"id": "B", "name": "Sample interchange"},
+    {"id": "C", "name": "Sample destination"},
+    {"id": "D", "name": "Sample loop stop"},
+    {"id": "Z", "name": "Sample isolated stop"}
+  ],
+  "services": [
+    {"id": "loop", "label": "L"},
+    {"id": "connector", "label": "C"},
+    {"id": "express", "label": "X"}
+  ],
+  "patterns": [
+    {"id": "p-loop", "service_id": "loop", "stop_ids": ["A", "B", "D", "B"]},
+    {"id": "p-connector", "service_id": "connector", "stop_ids": ["A", "B", "C"]},
+    {"id": "p-express", "service_id": "express", "stop_ids": ["A", "C"]}
+  ],
+  "edges": [
+    {"id": "l0", "pattern_id": "p-loop", "from_index": 0, "distance_m": 100},
+    {"id": "l1", "pattern_id": "p-loop", "from_index": 1, "distance_m": 200},
+    {"id": "l2", "pattern_id": "p-loop", "from_index": 2, "distance_m": 200},
+    {"id": "c0", "pattern_id": "p-connector", "from_index": 0, "distance_m": 180},
+    {"id": "c1", "pattern_id": "p-connector", "from_index": 1, "distance_m": 150},
+    {"id": "x0", "pattern_id": "p-express", "from_index": 0, "distance_m": 800}
+  ]
+}

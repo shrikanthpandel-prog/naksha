@@ -1,0 +1,6 @@
+[project]
+name = "naksha"
+version = "0.1.0"
+description = "Bengaluru public transport route planner assessment scaffold"
+requires-python = ">=3.12"
+dependencies = []
